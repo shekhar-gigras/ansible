@@ -1,7 +1,7 @@
 [Webservers]
-vm1 ansible_host=192.168.29.24
-vm2 ansible_host=192.168.29.25
-vm3 ansible_host=192.168.29.26
+vm4 ansible_host=192.168.29.24
+vm5 ansible_host=192.168.29.25
+vm6 ansible_host=192.168.29.26
 
 [Stage]
 192.168.29.[11:20]
