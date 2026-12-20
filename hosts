@@ -1,7 +1,7 @@
 [webservers]
-vm1
-vm2
-vm3
+vm1 ansible_host=192.168.29.21
+vm2 ansible_host=192.168.29.22
+vm3 ansible_host=192.168.29.23
 
 [prod]
 192.168.29.[1:10]
