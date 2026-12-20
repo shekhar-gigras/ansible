@@ -1,4 +1,4 @@
-[Prod-Webservers]
+[Prod_Webservers]
 vm1 ansible_host=192.168.29.24
 vm2 ansible_host=192.168.29.25
 vm3 ansible_host=192.168.29.26
