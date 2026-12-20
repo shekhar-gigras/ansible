@@ -1,0 +1,7 @@
+[webservers]
+vm1
+vm2
+vm3
+
+[prod]
+192.168.29.[1:10]
